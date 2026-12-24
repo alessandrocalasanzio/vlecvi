@@ -3,7 +3,6 @@ import React, { useState } from "react";
 import { Col, Row } from 'react-bootstrap';
 import Button from 'react-bootstrap/Button';
 
-import BlogFiltro from "../BlogFiltro";
 import Navbar from "../../1.Navbar";
 import AltriProgetti from "../../AltriProgetti";
 
@@ -259,10 +258,6 @@ const Excel = () => {
   
 </Row>
       <AltriProgetti />
-
-      <p className="titolo1Blog">ALTRI ARTICOLI DEL BLOG:</p>
-
-      <BlogFiltro />
     </div>
 
 

@@ -24,11 +24,6 @@ const Navbar1 = () => {
                 <span className="nav-link">Progetti</span>
             </li>
             </Link>
-            <Link to="/blog">
-            <li className="nav-item">
-                <span className="nav-link">Blog</span>
-            </li>
-            </Link>
             <Link to="/contatti">
             <li className="nav-item">
                 <span className="nav-link">Contatti</span>

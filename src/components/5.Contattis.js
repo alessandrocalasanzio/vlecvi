@@ -10,7 +10,7 @@ const Contattis = () => {
 
     return (
         <div>
-            <Container fluid>
+            <Container fluid className="bordoSopraContatti">
                 <Row>
                     <Col className=" ProgettiColonnaContatti" >
                         <div data-aos="fade">

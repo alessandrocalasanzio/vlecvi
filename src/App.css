@@ -837,6 +837,11 @@ span {
   align-items: flex-start;
 }
 
+/* Linea tra Progetti e Contatti in home: prima la disegnava il bordo superiore del Blog (tolto il 24/12/2026) */
+.bordoSopraContatti {
+  border-top: 2px solid black;
+}
+
 div.gallery img {
   width: 100%;
   height: 250px;

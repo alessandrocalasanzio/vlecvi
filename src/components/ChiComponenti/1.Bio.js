@@ -45,7 +45,6 @@ const Bio = () => {
   <ul className='testoSezione__elenco'>
     <li>Sviluppo VlecviBot, il mio software di trading automatico sull'oro.</li>
     <li>Sto creando Janay, il mio assistente AI personale.</li>
-    <li>Sono il social media manager del ristorante “Da Giannino - L'Angolo d'Abruzzo”.</li>
     <li>Studio e rimango aggiornato su tutto quello che ruota intorno all'intelligenza artificiale.</li>
   </ul>
 

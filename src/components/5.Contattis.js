@@ -12,6 +12,14 @@ const Contattis = () => {
         <div>
             <Container fluid className="bordoSopraContatti">
                 <Row>
+                    <Col id="ColHover" className="bordoColonna" md={2}>
+                        <div data-aos="fade">
+                            <Link to="/contatti">
+                                <h1 className='vertical-rl'><small className='more'>More to</small> Contatti</h1>
+                            </Link>
+                        </div>
+                    </Col>
+
                     <Col className=" ProgettiColonnaContatti" >
                         <div data-aos="fade">
 
@@ -63,14 +71,6 @@ const Contattis = () => {
                         </div>
 
 
-                    </Col>
-
-                    <Col id="ColHover" className=' thumbContatti colRight ' md={2}>
-                       <div data-aos="fade">
-                        <Link to="/contatti">
-                            <h1 className='vertical-rl1 '><small className='more'>More to</small> Contatti</h1>
-                        </Link>
-                        </div>
                     </Col>
                 </Row>
 

@@ -5,7 +5,7 @@ import { Link } from 'react-router-dom';
   Sceglie da solo come aprire un indirizzo:
   - esterno (http/https)  -> <a> in una scheda nuova
   - mailto: o tel:        -> <a> normale, senza scheda nuova
-  - interno (/blog, ...)  -> <Link> di react-router, come prima
+  - interno (/excel, ...)  -> <Link> di react-router, come prima
 
   rel="noopener noreferrer" impedisce alla pagina aperta di agire
   sulla scheda di partenza.

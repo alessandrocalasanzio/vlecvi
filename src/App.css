@@ -842,6 +842,12 @@ span {
   border-top: 2px solid black;
 }
 
+/* Home: etichetta Contatti a sinistra, bordi come la sezione Chi Sono (niente bordo doppio accanto all'etichetta, 2px sul lato destro) */
+.bordoSopraContatti .bordoColonna + .ProgettiColonnaContatti {
+  border-left: 0;
+  border-right: 2px solid black;
+}
+
 div.gallery img {
   width: 100%;
   height: 250px;

@@ -339,7 +339,7 @@ const Janay = () => {
           <form action="https://paypal.me/acalasanzio?locale.x=it_IT&country.x=IT" method="post" target="_top">
             <input type="hidden" name="business" value="TUM7KNN6PNHDS" />
             <input type="hidden" name="no_recurring" value="0" />
-            <input type="hidden" name="item_name" value="Dona pure con Paypal se l'articolo di questo Blog ti è piaciuto e mi vuoi sostenere :)" />
+            <input type="hidden" name="item_name" value="Dona pure con Paypal se questo progetto ti è piaciuto e mi vuoi sostenere :)" />
             <input type="hidden" name="currency_code" value="EUR" />
 
             {/* Pulsante di donazione di PayPal */}

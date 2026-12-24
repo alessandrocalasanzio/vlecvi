@@ -54,12 +54,6 @@ const WebList = () => {
     descrizione: "Uno dei siti più famosi dove trovare TORRENT di diverso tipo: Musica, Film e videogiocchi.",
     category: "Torrent"
   },
-  {
-    title: "RAR BG",
-    link: "https://www.foodspring.it/",
-    descrizione: "Sito dove trovare torrent più che altro di film.",
-    category: "Torrent"
-  },
 /*-----------------------------------BLOG INFORMATICI-----------------------------------------------------*/
 
 
@@ -138,7 +132,7 @@ const WebList = () => {
   },
   {
     title: "TEMP MAIL",
-    link: "https://woopcase.com/it",
+    link: "https://temp-mail.org/",
     descrizione: "Sito dove creare mail temporanee.",
     category: 'Sicurezza'
   },
@@ -265,7 +259,13 @@ const WebList = () => {
     link: "https://woodstockzambon.com/",
     descrizione: "Sito interessante con orologi particolari.",
     category: "Orologi"
-    
+
+  },
+  {
+    title: "SWATCH",
+    link: "https://www.swatch.com/it-it/home",
+    descrizione: "Uno dei brand più famosi in fatto di orologi.",
+    category: "Orologi"
   },
 
 /*----------------------------------------GIOIELLI&VESTITI PARTICOLARI-------------------------------------------------------*/
@@ -298,7 +298,7 @@ const WebList = () => {
   },
   {
     title: "G STAR RAW",
-    link: "https://bittersweetparis.com/",
+    link: "https://www.g-star.com/",
     descrizione: "Sito simile ad ASOS ma con alcune chicche di nicchia.",
     category: "VestitiParticolari"
   },
@@ -395,7 +395,7 @@ const WebList = () => {
   },
   {
     title: "PCSX2",
-    link: "https://www.wemod.com/",
+    link: "https://pcsx2.net/",
     descrizione: "Sito dove poter scaricare l'emulatore ps2 per poterci giocare direttamente su PC! (Guida inclusa nel sito)",
     category: 'Videogame'
   },
@@ -477,6 +477,12 @@ const WebList = () => {
     title: "SMART SERIAL",
     link: "https://smartserials.com/",
     descrizione: "Sito che permette di generare/trovare numeri di serie per l'attivazione di software.",
+    category:'SoftwarePc'
+  },
+  {
+    title: "LIFE AT SPACES",
+    link: "https://lifeat.io/",
+    descrizione: "Un moderno task manager da scaricare sul tuo pc.",
     category:'SoftwarePc'
   },
 
@@ -571,6 +577,18 @@ const WebList = () => {
     title: "VVVVID",
     link: "https://www.vvvvid.it/show/&r",
     descrizione: "Sito legale dove poter guardare anime. (Pubblicità parecchio snervante).",
+    category: "Streaming"
+  },
+  {
+    title: "UNLISTED VIDEO",
+    link: "https://unlistedvideos.com/",
+    descrizione: "Sito che permette di trovare e scaricare video di Youtube che non sono elencati.",
+    category: "Streaming"
+  },
+  {
+    title: "CATFLIX",
+    link: "https://www.championcat.cl/catflix/",
+    descrizione: "Sito dove vedere le serie tv di Netflix... ma con i gatti. (Devo ancora capirla bene ahah)",
     category: "Streaming"
   },
 
@@ -871,6 +889,12 @@ const WebList = () => {
     title: "SICILU",
     link: "https://www.sicilyaddict.it/",
     descrizione: "Altro Sito dove poter comprare artigianali siciliani.",
+    category: "Cibo"
+  },
+  {
+    title: "BURGEZ",
+    link: "https://burgez.com/",
+    descrizione: "Sito di una catena di fast food che sta prendendo sempre più piede in Italia (ancora da provare).",
     category: "Cibo"
   },
 /*------------------------------------BLOG VARI--------------------------------------------------*/
@@ -1174,7 +1198,7 @@ const WebList = () => {
 },
 {
     title: "MY FONTS",
-    link: "https://www.dafont.com/it/",
+    link: "https://www.myfonts.com/",
     descrizione: "Un altro sito molto curato dove trovare font gratuiti",
     category: "Font&Color"
 },
@@ -1186,7 +1210,7 @@ const WebList = () => {
 },
 {
     title: "CREATIVE FABRICA",
-    link: "https://www.dafont.com/it/",
+    link: "https://www.creativefabrica.com/",
     descrizione: "Sito interessante dove trovare font questa volta a pagamento.",
     category: "Font&Color"
 },
@@ -1243,18 +1267,6 @@ const WebList = () => {
         category: "SitiInteressanti"
     },
     {
-        title: "COLOR RAL RGB",
-        link: "https://ralcolores.mrket.net/indexE.php",
-        descrizione: "Uno dei siti migliori dove trovare colori RGB per i vostri progetti.",
-        category: "Font&Color"
-    },
-    {
-        title: "COLORZILLA",
-        link: "https://www.colorzilla.com/chrome/",
-        descrizione: "Widget per Chrome che permette di leggere il codice del colore da qualsiasi punto del browser.",
-        category: "Font&Color"
-    },
-    {
         title: "CON LA VOCE DI",
         link: "https://www.conlavocedi.com/#/",
         descrizione: "Sito dove trovare voci personalizzate per fare un regalo o per utilizzare anche come voce del navigatore(Waze).",
@@ -1267,22 +1279,16 @@ const WebList = () => {
         category: "SitiInteressanti"
     },
     {
-        title: "CREATIVE FABRICA",
-        link: "https://www.dafont.com/it/",
-        descrizione: "Sito interessante dove trovare font questa volta a pagamento.",
-        category: "Font&Color"
+        title: "COVER ISLAND SHOP",
+        link: "https://coversisland.ecwid.com/",
+        descrizione: "Sito dove poter trovare cover particolari per il vostro smartphone.",
+        category: "SitiInteressanti"
     },
     {
         title: "CRISS BELLINI",
         link: "https://crissbellini.com/",
         descrizione: "Sito dove poter comprare gigantografie di varie opere(Moderne/Classiche).",
         category: "SitiInteressanti"
-    },
-    {
-        title: "DA FONT",
-        link: "https://www.dafont.com/it/",
-        descrizione: "Il migliore sito dove trovare font gratuiti.",
-        category: "Font&Color"
     },
     {
         title: "DESK SPACING",
@@ -1399,12 +1405,6 @@ const WebList = () => {
         category: "SitiInteressanti"
     },
     {
-        title: "MY FONTS",
-        link: "https://www.dafont.com/it/",
-        descrizione: "Un altro sito molto curato dove trovare font gratuiti",
-        category: "Font&Color"
-    },
-    {
         title: "NANOLEAF",
         link: "https://nanoleaf.me/it-IT/",
         descrizione: "Sito dove poter comprare i migliori cubotti RGB presenti sul mercato.",
@@ -1468,6 +1468,12 @@ const WebList = () => {
         title: "SMODIN WRITER",
         link: "https://smodin.io/",
         descrizione: "Assistente virtuale per aiutarti a scrivere e riorganizzare i tuoi testi.",
+        category: "SitiInteressanti"
+    },
+    {
+        title: "SPEND ELON MUSK",
+        link: "https://www.spend-elon-fortune.com/",
+        descrizione: "Sito dove provare a spendere in ogni modo possibile tutto il patrimonio di Elon Musk.",
         category: "SitiInteressanti"
     },
     {

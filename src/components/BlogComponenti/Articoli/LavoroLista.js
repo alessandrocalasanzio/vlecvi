@@ -49,13 +49,13 @@ const LavoroLista = () => {
     },
     {
         title: "INFOJOBS",
-        link: "https://www.monster.it/",
+        link: "https://www.infojobs.it/",
         descrizione: "Digital Company n. 1 in Italia per la ricerca di lavoro online",
         category: "Lavoro"
     },
     {
         title: "MONSTER",
-        link: "https://www.infojobs.it/",
+        link: "https://www.monster.it/",
         descrizione: "Agglomerato di annunci di lavoro simile ad Indeed.",
         category: "Lavoro"
     },
@@ -171,7 +171,7 @@ const LavoroLista = () => {
 },
 {
   title: "DIGITAL DEFYND",
-  link: "https://www.start2impact.it/",
+  link: "https://digitaldefynd.com/",
   descrizione: "Uno dei migliori siti per trovare corsi su qualsiasi cosa. Anche corsi gratis.",
   category: "CorsiDigitali"
 },

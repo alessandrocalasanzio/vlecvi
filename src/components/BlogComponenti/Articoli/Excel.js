@@ -51,7 +51,7 @@ const Excel = () => {
           <div className='testoBlog'>
 
             <div className='mastheadArticolo'>
-              <p className='mastheadSezione__eyebrow'>Blog · Mini-progetto</p>
+              <p className='mastheadSezione__eyebrow'>Mini-progetto</p>
               <h1 className='mastheadSezione__titolo'>Tenere traccia delle spese</h1>
               <p className='mastheadSezione__lead'>Un file Excel per registrare entrate e uscite dei propri conti e vedere, mese per mese, se il totale cresce o cala — anche in percentuale.</p>
               <p className='mastheadSezione__nota'>Prima della guida conviene scaricare il file: le schermate che seguono mostrano proprio quello.</p>

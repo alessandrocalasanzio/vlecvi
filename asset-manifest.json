@@ -1,9 +1,9 @@
 {
   "files": {
-    "main.css": "/static/css/main.75489a3b.css",
-    "main.js": "/static/js/main.2d860ca1.js",
-    "static/js/460.e161f36a.chunk.js": "/static/js/460.e161f36a.chunk.js",
-    "static/js/830.e7a123e1.chunk.js": "/static/js/830.e7a123e1.chunk.js",
+    "main.css": "/static/css/main.1ca60a87.css",
+    "main.js": "/static/js/main.aaf1f3ca.js",
+    "static/js/460.1c5384ae.chunk.js": "/static/js/460.1c5384ae.chunk.js",
+    "static/js/771.6633fc17.chunk.js": "/static/js/771.6633fc17.chunk.js",
     "static/js/102.75babd07.chunk.js": "/static/js/102.75babd07.chunk.js",
     "static/css/186.392a58e9.chunk.css": "/static/css/186.392a58e9.chunk.css",
     "static/js/186.88d55880.chunk.js": "/static/js/186.88d55880.chunk.js",
@@ -268,10 +268,10 @@
     "static/media/sito-0-banner.svg": "/static/media/sito-0-banner.6e4736cd89618ca554f1975a799ebc78.svg",
     "static/media/Notionwall.png": "/static/media/Notionwall.13715945653f8411d7db.png",
     "index.html": "/index.html",
-    "main.75489a3b.css.map": "/static/css/main.75489a3b.css.map",
-    "main.2d860ca1.js.map": "/static/js/main.2d860ca1.js.map",
-    "460.e161f36a.chunk.js.map": "/static/js/460.e161f36a.chunk.js.map",
-    "830.e7a123e1.chunk.js.map": "/static/js/830.e7a123e1.chunk.js.map",
+    "main.1ca60a87.css.map": "/static/css/main.1ca60a87.css.map",
+    "main.aaf1f3ca.js.map": "/static/js/main.aaf1f3ca.js.map",
+    "460.1c5384ae.chunk.js.map": "/static/js/460.1c5384ae.chunk.js.map",
+    "771.6633fc17.chunk.js.map": "/static/js/771.6633fc17.chunk.js.map",
     "102.75babd07.chunk.js.map": "/static/js/102.75babd07.chunk.js.map",
     "186.392a58e9.chunk.css.map": "/static/css/186.392a58e9.chunk.css.map",
     "186.88d55880.chunk.js.map": "/static/js/186.88d55880.chunk.js.map",
@@ -308,7 +308,7 @@
     "108.4aea7ba0.chunk.js.map": "/static/js/108.4aea7ba0.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.75489a3b.css",
-    "static/js/main.2d860ca1.js"
+    "static/css/main.1ca60a87.css",
+    "static/js/main.aaf1f3ca.js"
   ]
 }

@@ -7,7 +7,7 @@ import { Link, useLocation } from 'react-router-dom';
 import LinkAdattivo from './LinkAdattivo.js';
 
 /*
-  Riquadro "Altri progetti" in fondo alle pagine di progetto, gemello di BlogFiltro.
+  Riquadro "Altri progetti" in fondo alle pagine di progetto, con lo stesso stile del vecchio elenco del Blog.
   Mostra tutti i progetti tranne quello della pagina in cui ci si trova.
   Per aggiungere un progetto basta una riga in elencoProgetti.
 */

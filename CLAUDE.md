@@ -28,11 +28,9 @@ src/
     1.Navbar.js / 1.1Navbar1.js   # due varianti navbar (quasi identiche, mantenerle in sync se si tocca una)
     2.Chi.js             # preview "Chi Sono" in home (testo con effetto typewriter + immagine w1.jpg)
     3.Progetti.js / 3.1Progetti1.js   # preview "Progetti" in home (due varianti)
-    4.Blog.js            # preview "Blog" in home
     5.Contattis.js / 5.1Contatti1.js  # preview "Contatti" in home (due varianti)
     Schede/              # componenti di pagina (una per rotta principale), assemblano Navbar + i pezzi sotto
       1.SchedaChi.js      # /chisono  → Bio + ChiFiltro
-      2.SchedaBlog.js     # /blog
       3.SchedaProgetti.js # /progetti
       4.SchedaContatti.js # /contatti
     ChiComponenti/
@@ -41,15 +39,14 @@ src/
       Musica.js            # embed playlist Spotify (iframe, ricordarsi sempre `title` univoco)
       Luoghi/              # una pagina per ogni viaggio (Barcellona.js, Parigi.js, ecc.) — tutte strutturalmente identiche
       Mappa/, Musei/        # componenti mappa e pagine mostre
-    BlogComponenti/
-      BlogFiltro.js        # filtri + elenco articoli blog
-      Articoli/            # un file per articolo (Excel.js, Notion.js, VlecviBot.js, WebList.js, LavoroLista.js)
+    BlogComponenti/      # nome storico: oggi contiene solo pagine di progetto (il Blog è stato tolto il 24/12/2026)
+      Articoli/            # una pagina per progetto (Excel.js, Notion.js, VlecviBot.js, Janay.js)
     ContattiComponenti/
       1.ContainerContatti.js  # testo contatti (stessa classe .testoBio) + link social
   img/                  # tutte le immagini statiche, import diretti nei componenti
 ```
 
-Pattern ricorrente in quasi ogni pagina di dettaglio (Luoghi/Articoli): `<Navbar/>` + colonna con label verticale (`.vertical-rl`) + contenuto + pulsante PayPal (`form action="https://paypal.me/acalasanzio?..."`) + `<BlogFiltro/>` o `<ChiFiltro/>` in fondo per continuare la navigazione.
+Pattern ricorrente in quasi ogni pagina di dettaglio (Luoghi/Progetti): `<Navbar/>` + colonna con label verticale (`.vertical-rl`) + contenuto + pulsante PayPal (`form action="https://paypal.me/acalasanzio?..."`) + `<AltriProgetti/>` o `<ChiFiltro/>` in fondo per continuare la navigazione.
 
 ## `App.css`: foglio di stile unico e fragile
 
@@ -61,7 +58,7 @@ Non ci sono CSS module o styled-components: **tutto** lo stile del sito passa da
 
 ### Classi chiave e trappole già scoperte
 
-- **`.vertical-rl` / `.vertical-rl1`** — le etichette verticali "More to Chi Sono / Progetti / Blog / Contatti", "Biografia", "Info Contatti" (writing-mode: vertical-rl + rotate:-180deg). L'utente ci tiene che restino **grandi e "con carattere"** (40px su desktop), non delle micro-label — è già successo che un redesign le rimpicciolisse troppo e sia stato esplicitamente respinto. Sotto i 480px il font va ridotto (28px) e sotto 355px ulteriormente (24px) altrimenti il testo va a capo su una "colonna" invisibile tagliata da `overflow-x:hidden` (bug "Chi Sono" → "Chi Son").
+- **`.vertical-rl` / `.vertical-rl1`** — le etichette verticali "More to Chi Sono / Progetti / Contatti", "Biografia", "Info Contatti" (writing-mode: vertical-rl + rotate:-180deg). L'utente ci tiene che restino **grandi e "con carattere"** (40px su desktop), non delle micro-label — è già successo che un redesign le rimpicciolisse troppo e sia stato esplicitamente respinto. Sotto i 480px il font va ridotto (28px) e sotto 355px ulteriormente (24px) altrimenti il testo va a capo su una "colonna" invisibile tagliata da `overflow-x:hidden` (bug "Chi Sono" → "Chi Son").
 - **`.testoBio`** (usata da `1.Bio.js` e `1.ContainerContatti.js`) — su desktop è `position:absolute; height:350px; overflow:auto`: un riquadro con **scroll interno** voluto (l'utente ci tiene: il testo scorre dentro il box, non allunga la pagina). Nel layout mobile impilato (`@media max-width:1090px`, scoped a `.noOver`) deve restare un contenitore scrollabile (`max-height` + `overflow-y:auto`), **non** `height:auto; overflow:visible` — quest'ultimo sembra "giusto" per non tagliare il testo ma in realtà rompe l'esperienza a scorrimento che il sito aveva da sempre.
 - **`.noOver`** — classe sul `Container` di Bio/Contatti che attiva il layout impilato "foto sopra, testo sotto" sotto i 1090px (per via del bug storico "foto si sovrappone al testo" causato da `.row > *`). Ha `overflow-y:hidden !important` globale — se aggiungi contenuto/altezza dentro un elemento `.noOver`, verifica che non venga clippato.
 - **`.hoverBlog` / `.mb-1`** — righe di liste (Luoghi, Articoli, filtri) che diventano nere con testo bianco all'hover. Le regole CSS (`.hoverBlog:hover a`, `.hoverBlog:hover h5`, `.hoverBlog:hover small`) targettizzano **tag specifici**: se il titolo è dentro uno `<span>` invece che `<a>` o `<h5>`, l'hover non lo colora più (bug reale già capitato). `.mb-1` inoltre ha `margin-left/right:auto` che centra il testo SE è un flex-item ristretto — per avere testo flush-left (come nel Blog) il `Link`/`<a>` deve essere l'elemento block esterno, non un item dentro un `div.d-flex.justify-content-between` con più fratelli.
@@ -69,6 +66,10 @@ Non ci sono CSS module o styled-components: **tutto** lo stile del sito passa da
 - **`.foldImg`** — immagine sotto la label "Chi Sono" in home: serve una regola base `width/height:100%; object-fit:cover`, non solo override in media query isolate.
 - Font principale: **'Space Grotesk'**, caricato via Google Fonts in `public/index.html` con `preconnect` + `display=swap`.
 - Redesign B/N minimalista (bordi neri puri, `border-radius:0` ovunque, scala tipografica in `:root`) applicato in una sessione precedente: mantenere questo stile per qualsiasi nuova UI.
+
+## Blog (tolto il 24/12/2026)
+
+Il Blog (pagine /blog, /weblist, /lavoro, riquadro in homepage, voce di menu) è stato tolto. I file sono archiviati fuori dal repository in `Desktop\1.Vlecvi\Archivio-Blog-2026-12-24\` (con LEGGIMI per ripristinarlo e le liste come preferiti) e nella storia Git al commit `68dc234`. Gli stili usati solo dal Blog sono in fondo ad `App.css`, sezione "ARCHIVIO CSS (BLOG)": non cancellarli. Le classi con "Blog" nel nome (`.hoverBlog`, `.btnBlog`, `.bordiContainerBlog`, `.testoBlog`...) sono ancora usate da Progetti e Chi Sono.
 
 ## Deploy
 
@@ -111,7 +112,7 @@ Per bug di CSS/responsive/hover, **leggere il codice non basta** — la cascata 
 
 ## Janay e sincronizzazione con il remoto
 
-- All'inizio di ogni sessione: esegui `git fetch` e guarda i rami `janay/*` e le pull request aperte. Janay è l'assistente AI di Alessandro: propone modifiche (bio, articoli del blog) solo in un ramo `janay/...` con una pull request, e non scrive mai su `master`.
+- All'inizio di ogni sessione: esegui `git fetch` e guarda i rami `janay/*` e le pull request aperte. Janay è l'assistente AI di Alessandro: propone modifiche (bio, pagine del sito) solo in un ramo `janay/...` con una pull request, e non scrive mai su `master`.
 - Riassumi cosa ha fatto (rami, commit, pull request) e segnala se il `master` locale è indietro rispetto a `origin/master`.
 - Se il `master` locale non ha modifiche e il remoto è avanti: proponi `git pull --ff-only` e aspetta il sì prima di eseguirlo.
 - Se ci sono modifiche locali non salvate, o i rami sono divergenti: non allineare da solo. Spiega la situazione e le opzioni.

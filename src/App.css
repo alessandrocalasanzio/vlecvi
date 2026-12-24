@@ -2091,6 +2091,14 @@ height: 150px !important;
   display: none;
 }
 
+/* Pagina Progetti su telefono: niente frecce, si scorre col dito (e il carosello avanza da solo) */
+@media (max-width: 767.98px) {
+  .carouselProgetti .carousel-control-prev,
+  .carouselProgetti .carousel-control-next {
+    display: none !important;
+  }
+}
+
 /* Frecce del carosello Progetti. Di default Bootstrap le fa larghe il 15% e
    alte quanto tutto il carosello: a 1440px sono fasce da 207px per lato, ma
    l'icona dentro ne occupa 30. I 177px avanzati stavano sopra la card e si

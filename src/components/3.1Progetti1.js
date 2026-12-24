@@ -55,7 +55,7 @@ const Progetti = () => {
           <Col className=" ProgettiColonna">
           <div data-aos="fade-right">
 
-          <Carousel prevIcon={<img  src={rightArrow} alt="Previous" style={{ width: '30px', height: '30px' }} />}
+          <Carousel className="carouselProgetti" prevIcon={<img  src={rightArrow} alt="Previous" style={{ width: '30px', height: '30px' }} />}
       nextIcon={<img  src={leftArrow} alt="Next" style={{ width: '40px', height: '30px' }} />}>
 
       <Carousel.Item>

@@ -3,7 +3,6 @@ import React, { useState } from "react";
 import { Col, Row } from 'react-bootstrap';
 import Button from 'react-bootstrap/Button';
 
-import BlogFiltro from "../BlogFiltro";
 import Navbar from "../../1.Navbar";
 import AltriProgetti from "../../AltriProgetti";
 
@@ -54,7 +53,7 @@ const Notion = () => {
           <div className='testoBlog'>
 
             <div className='mastheadArticolo'>
-              <p className='mastheadSezione__eyebrow'>Blog · Mini-progetto</p>
+              <p className='mastheadSezione__eyebrow'>Mini-progetto</p>
               <h1 className='mastheadSezione__titolo'>Il mondo di Notion</h1>
               <p className='mastheadSezione__lead'>Cos'è Notion, come funziona e, alla fine, un mio template personale da riusare.</p>
               <p className='mastheadSezione__nota'>È il secondo mini-progetto pubblicato su questo sito.</p>
@@ -212,10 +211,6 @@ const Notion = () => {
   
 </Row>
       <AltriProgetti />
-
-      <p className="titolo1Blog">ALTRI ARTICOLI DEL BLOG:</p>
-
-      <BlogFiltro />
     </div>
 
 

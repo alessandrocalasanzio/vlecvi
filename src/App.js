@@ -6,7 +6,6 @@ import 'bootstrap/dist/css/bootstrap.min.css';
 import Navbar from './components/1.Navbar';
 import Chi from './components/2.Chi';
 import Progetti from './components/3.Progetti';
-import Blog from './components/4.Blog';
 import Contattis from './components/5.Contattis.js';
 import { BrowserRouter as Router, Route } from 'react-router-dom';
 import { Routes as Switch } from "react-router";
@@ -19,7 +18,6 @@ import Cookies from 'js-cookie';
 
 // Code splitting per rotta: le pagine secondarie vengono caricate solo quando servono
 const SchedaChi = lazy(() => import('./components/Schede/1.SchedaChi.js'));
-const SchedaBlog = lazy(() => import('./components/Schede/2.SchedaBlog.js'));
 const SchedaProgetti = lazy(() => import('./components/Schede/3.SchedaProgetti.js'));
 const SchedaContatti = lazy(() => import('./components/Schede/4.SchedaContatti.js'));
 const Leo = lazy(() => import('./components/ChiComponenti/Musei/Leo.js'));
@@ -42,13 +40,11 @@ const Desenzano = lazy(() => import('./components/ChiComponenti/Luoghi/Desenzano
 const Grecia = lazy(() => import('./components/ChiComponenti/Luoghi/Grecia.js'));
 const CasaLeopardi = lazy(() => import('./components/ChiComponenti/Musei/CasaLeopardi.js'));
 const MuseiGrecia = lazy(() => import('./components/ChiComponenti/Musei/MuseiGrecia.js'));
-const WebList = lazy(() => import('./components/BlogComponenti/Articoli/WebList.js'));
 const Excel = lazy(() => import('./components/BlogComponenti/Articoli/Excel.js'));
 const Notion = lazy(() => import('./components/BlogComponenti/Articoli/Notion.js'));
 const VlecviBot = lazy(() => import('./components/BlogComponenti/Articoli/VlecviBot.js'));
 const Janay = lazy(() => import('./components/BlogComponenti/Articoli/Janay.js'));
 const Musica = lazy(() => import('./components/ChiComponenti/Musica.js'));
-const LavoroLista = lazy(() => import('./components/BlogComponenti/Articoli/LavoroLista.js'));
 
 
 function App() {
@@ -90,7 +86,6 @@ function App() {
       <Suspense fallback={<Loading />}>
         <Switch>
           <Route path="/chisono" element={<SchedaChi />}></Route>
-          <Route path="/blog" element={<SchedaBlog />}></Route>
           <Route path="/progetti" element={<SchedaProgetti />}></Route>
           <Route path="/contatti" element={<SchedaContatti />}></Route>
 
@@ -117,9 +112,7 @@ function App() {
           <Route path="/casaleopardi" element={<CasaLeopardi />}></Route>
           <Route path="/museigrecia" element={<MuseiGrecia />}></Route>
 
-          <Route path="/weblist" element={<WebList />}></Route>
           <Route path="/excel" element={<Excel />}></Route>
-          <Route path="/lavoro" element={<LavoroLista />}> </Route>
           <Route path="/musica" element={<Musica />}></Route>
           <Route path="/notion" element={<Notion />}></Route>
           <Route path="/vlecvibot" element={<VlecviBot />}></Route>
@@ -135,7 +128,6 @@ function App() {
                   <Navbar />
                   <Chi />
                   <Progetti />
-                  <Blog />
                   <Contattis />
                   <footer>Vlecvi© - Tutti i diritti Riservati.</footer>
 

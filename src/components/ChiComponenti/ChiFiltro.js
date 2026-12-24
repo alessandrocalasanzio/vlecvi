@@ -2,7 +2,6 @@ import React, { useState, useEffect, useRef } from 'react'; // Aggiunto useEffec
 import Container from 'react-bootstrap/Container';
 import Row from 'react-bootstrap/Row';
 import Col from 'react-bootstrap/Col';
-import { Link } from 'react-router-dom';
 import LinkAdattivo from '../LinkAdattivo.js';
 
 import 'bootstrap/dist/css/bootstrap.min.css';
@@ -119,17 +118,15 @@ const ChiFiltro = () => {
       <Container fluid className="bordiContainerBlog">
         <Row>
           <Col id="ColHover" className="bordoColonna" md={2}>
-            <Link to="/blog">
-                <h1 className='vertical-rl'>
-                  <div>
-                    {filteredItems.map((item, index) => (
-                      <div key={index}>
-                        {item.titolo}
-                      </div>
-                    ))}
+            <h1 className='vertical-rl'>
+              <div>
+                {filteredItems.map((item, index) => (
+                  <div key={index}>
+                    {item.titolo}
                   </div>
-                </h1>
-            </Link>
+                ))}
+              </div>
+            </h1>
           </Col>
 
           <Col className='thumb'>

@@ -795,16 +795,6 @@ span {
 
 
 
- .text-muted1 {
-  font-family: 'Space Grotesk', sans-serif;
-  color: black !important;
-  z-index: 99999;
-}
-.text-muted1:hover {
-  font-family: 'Space Grotesk', sans-serif;
-  color: white !important;
-  z-index: 99999;
-}
 .hoverBlog{
   background-color: white;
   color: black;
@@ -832,17 +822,6 @@ span {
   border-top: 2px solid black;
 }
 
-.d-flex1 {
-  display: flex !important;
-  z-index: 9999;
-}
-
-@media screen and (max-width: 1200px) {
-  .d-flex1 {
-    display: contents !important;
-    z-index: 9999;
-  }
-}
 
 /*------------------------------------------------FINE BLOG---------------------------------------------*/
 
@@ -856,6 +835,11 @@ span {
   width: 100%;
   justify-content: start;
   align-items: flex-start;
+}
+
+/* Linea tra Progetti e Contatti in home: prima la disegnava il bordo superiore del Blog (tolto il 24/12/2026) */
+.bordoSopraContatti {
+  border-top: 2px solid black;
 }
 
 div.gallery img {
@@ -1395,38 +1379,11 @@ h3:active.buttone {
   background-size:cover;
   background-position: center;
 }
-#myBtnContainer{
-  text-align: center;
-  float: row;
-  border: 2px solid black;
-  background-image: url("./img/Generale/list.jpg");
-  background-repeat: no-repeat;
-  background-size:cover;
-  background-position: center;
-}
-#myBtnContainer1{
-  text-align: center;
-  float: row;
-  border: 2px solid black;
-  background-image: url("./img/Generale/laptop.jpg");
-  background-repeat: no-repeat;
-  background-size:cover;
-  background-position: center;
-}
 .button-1{
   text-align: center;
   float: row;
   border: 2px solid black;
   background-image: url("./img/Generale/miami.jpg") !important;
-  background-repeat: no-repeat;
-  background-size:cover;
-  background-position: center;
-}
-.button-1Blog{
-  text-align: center;
-  float: row;
-  border: 2px solid black;
-  background-image: url("./img/Generale/laptop.jpg") !important;
   background-repeat: no-repeat;
   background-size:cover;
   background-position: center;
@@ -1439,38 +1396,11 @@ h3:active.buttone {
   background-repeat: no-repeat;
   background-size:cover;
 }
-.button-2Blog{
-  text-align: center;
-  float: row;
-  border: 2px solid black;
-  background-image: url("./img/Generale/finance.jpg") !important;
-  background-position: top top !important;
-  background-repeat: no-repeat;
-  background-size:cover;
-}
 .button-3{
   text-align: center;
   float: row;
   border: 2px solid black;
   background-image: url("./img/Generale/list.jpg") !important;
-  background-repeat: no-repeat;
-  background-size:cover;
-  background-position: center !important;
-}
-.button-3Blog{
-  text-align: center;
-  float: row;
-  border: 2px solid black;
-  background-image: url("./img/Generale/growth.jpg") !important;
-  background-repeat: no-repeat;
-  background-size:cover;
-  background-position: center !important;
-}
-.button-4Blog{
-  text-align: center;
-  float: row;
-  border: 2px solid black;
-  background-image: url("./img/Generale/list1.jpg") !important;
   background-repeat: no-repeat;
   background-size:cover;
   background-position: center !important;
@@ -1723,17 +1653,6 @@ h3:active.buttone {
 span{
   width: auto;
 }
-.link-bar {
-  display: flex;
-  align-items: center; /* Opzionale: allinea verticalmente al centro */
-  font-family: 'Space Grotesk', sans-serif;
-  font-size: 2rem;
-  letter-spacing: 2px;
-  font-weight: 600;
-  border-bottom: 2px solid black;
-  border-left: 2px solid black;
-  border-right: 2px solid black;
-}
 .link-bar1 {
   display: flex;
   align-items: center; /* Opzionale: allinea verticalmente al centro */
@@ -1748,13 +1667,6 @@ span{
 }
 
 @media (max-width: 780px) {
-  .link-bar {
-    display: block;
-    font-size: 1.5rem;
-    margin-left: auto !important;
-    margin-right: auto !important;
-
-  }
   .link-bar1 {
     display: block;
     font-size: 1.5rem;
@@ -2469,5 +2381,116 @@ div.gallery img {
   /* .paddingt-large--2 dà 3.2rem per lato: su telefono lascia troppo poco spazio alle tabelle */
   .paginaJanay .cardt__content.paddingt-large--2 {
     padding: 1.6rem 0.9rem;
+  }
+}
+
+/*==================================== ARCHIVIO CSS (BLOG) ====================================
+  Regole usate solo dal Blog, tolto dal sito il 24/12/2026 (archivio: Desktop\1.Vlecvi\Archivio-Blog-2026-12-24).
+  Spostate qui senza modifiche: oggi non si applicano a nessun elemento.
+  Restano nel resto del file le regole condivise con Chi Sono (#myBtnContainer* raggruppati con #myBtnContainerChi).
+==============================================================================================*/
+
+.text-muted1 {
+  font-family: 'Space Grotesk', sans-serif;
+  color: black !important;
+  z-index: 99999;
+}
+.text-muted1:hover {
+  font-family: 'Space Grotesk', sans-serif;
+  color: white !important;
+  z-index: 99999;
+}
+
+.d-flex1 {
+  display: flex !important;
+  z-index: 9999;
+}
+
+@media screen and (max-width: 1200px) {
+  .d-flex1 {
+    display: contents !important;
+    z-index: 9999;
+  }
+}
+
+#myBtnContainer{
+  text-align: center;
+  float: row;
+  border: 2px solid black;
+  background-image: url("./img/Generale/list.jpg");
+  background-repeat: no-repeat;
+  background-size:cover;
+  background-position: center;
+}
+
+#myBtnContainer1{
+  text-align: center;
+  float: row;
+  border: 2px solid black;
+  background-image: url("./img/Generale/laptop.jpg");
+  background-repeat: no-repeat;
+  background-size:cover;
+  background-position: center;
+}
+
+.button-1Blog{
+  text-align: center;
+  float: row;
+  border: 2px solid black;
+  background-image: url("./img/Generale/laptop.jpg") !important;
+  background-repeat: no-repeat;
+  background-size:cover;
+  background-position: center;
+}
+
+.button-2Blog{
+  text-align: center;
+  float: row;
+  border: 2px solid black;
+  background-image: url("./img/Generale/finance.jpg") !important;
+  background-position: top top !important;
+  background-repeat: no-repeat;
+  background-size:cover;
+}
+
+.button-3Blog{
+  text-align: center;
+  float: row;
+  border: 2px solid black;
+  background-image: url("./img/Generale/growth.jpg") !important;
+  background-repeat: no-repeat;
+  background-size:cover;
+  background-position: center !important;
+}
+
+.button-4Blog{
+  text-align: center;
+  float: row;
+  border: 2px solid black;
+  background-image: url("./img/Generale/list1.jpg") !important;
+  background-repeat: no-repeat;
+  background-size:cover;
+  background-position: center !important;
+}
+
+.link-bar {
+  display: flex;
+  align-items: center; /* Opzionale: allinea verticalmente al centro */
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 2rem;
+  letter-spacing: 2px;
+  font-weight: 600;
+  border-bottom: 2px solid black;
+  border-left: 2px solid black;
+  border-right: 2px solid black;
+}
+
+@media (max-width: 780px) {
+  .link-bar {
+    display: block;
+    font-size: 1.5rem;
+    margin-left: auto !important;
+    margin-right: auto !important;
+
   }
 }
